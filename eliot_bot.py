@@ -7048,6 +7048,7 @@ def attach_bot_handlers(bot: TelegramClient) -> None:
           return
       import zipfile, io
       req_content = (
+          "aiohttp\n"
           "telethon\n"
           "pytz\n"
       )
